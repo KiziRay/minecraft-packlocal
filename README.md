@@ -4,12 +4,12 @@
 
 把 Minecraft 整合包翻成**台灣繁體中文**的 Windows 工具。模組文字、FTB 任務、書本、腳本與光影選單一起翻，用語轉成台灣說法。套用前自動備份，隨時可以移除還原。
 
-目前版本：**2.0.0**（代號 bonfire）
+目前版本：**2.0.1**（代號 bonfire）
 
 ## 下載
 
 - 官方網站：<https://mcpl.zeitfrei.uk>
-- 或到本倉庫的 [Releases](https://github.com/KiziRay/minecraft-packlocal/releases) 下載 `MCPL-2.0.0.exe`
+- 或到本倉庫的 [Releases](https://github.com/KiziRay/minecraft-packlocal/releases) 下載 `MCPL-2.0.1.exe`
 
 免安裝，單一執行檔，Windows 10／11（64 位元）。第一次執行時 Windows 可能顯示 SmartScreen 提醒，這是因為執行檔沒有付費的程式碼簽章。
 
